@@ -84,7 +84,7 @@ My goal is to consistently improve my coding skills, contribute to meaningful pr
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
-📧 Email: YOUR_EMAIL_ADDRESS
+📧 Email: mspriyan7200@gmail.com
 
 ---
 
